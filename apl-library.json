@@ -1,20 +1,20 @@
 {
-  "name": "boto3_dataclass_savingsplans",
-  "package": "boto3_dataclass_savingsplans",
-  "version": "1.0.0",
-  "title": "مكتبة boto3_dataclass_savingsplans للغة APL",
-  "description": "مكتبة boto3_dataclass_savingsplans للغة APL. كلمات عربية للغة APL تلف حزمة boto3_dataclass_savingsplans.",
-  "entry": "boto3_dataclass_savingsplans_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "boto3_dataclass_savingsplans"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "boto3_dataclass_savingsplans"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_savingsplans"
+ "name": "boto3_dataclass_savingsplans",
+ "package": "boto3_dataclass_savingsplans",
+ "version": "1.0.0",
+ "title": "مكتبة boto3_dataclass_savingsplans للغة APL",
+ "description": "موديلات dataclass لخدمة savingsplans في boto3 بأسماء عربية: استجابات إنشاء خطط التوفير ومعرّفاتها.",
+ "entry": "boto3_dataclass_savingsplans_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "boto3_dataclass_savingsplans"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "boto3_dataclass_savingsplans"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-boto3_dataclass_savingsplans"
 }
